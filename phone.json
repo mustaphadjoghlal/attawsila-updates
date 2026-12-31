@@ -1,10 +1,10 @@
 {
  "base": 9,
- "patch": 10,
- "file": "phone/9-10.pck",
- "size": 19249396,
- "sha256": "4ed3587092e8ac4c40b30f44c23ae1c09b04cec9a4585ad1317d18ab5daf966f",
- "notes": "سمك سيد البحار وطاولته والقط النائم في المسمكة",
+ "patch": 11,
+ "file": "phone/9-11.pck",
+ "size": 19308292,
+ "sha256": "51185d80b4965cd27a9bed120b5cb1d655608dddf6efc907951fd98adf209bbc",
+ "notes": "ساحة الشهداء والجامع الجديد: الكشك والحمام والنافورة والسارية والخيام",
  "parts": [
   [
    "phone/c/6866cbe3e8ca.pck",
