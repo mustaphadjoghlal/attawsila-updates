@@ -1,8 +1,1 @@
-{
- "base": 5,
- "patch": 1,
- "file": "phone/5-1.pck",
- "size": 18876,
- "sha256": "d8b4f64e96e812f811a391ad9a15de9a4bdc2a44dcd87d695844a857ddcae5ba",
- "notes": "تجربة التحديث"
-}
+{"base": 5, "patch": 0, "file": "", "size": 0, "sha256": "", "notes": ""}
