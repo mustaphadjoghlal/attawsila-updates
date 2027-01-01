@@ -1,10 +1,10 @@
 {
  "base": 9,
- "patch": 23,
- "file": "phone/9-23.pck",
- "size": 74027644,
- "sha256": "d79a08846022dfaa885e9904fe7bf9bcaa18e2a88d98ee0e5c1e944c74c28bbe",
- "notes": "السيارة ثابتة بلا اهتزاز عند البداية، وظل ثابت خفيف للشخصيات",
+ "patch": 25,
+ "file": "phone/9-25.pck",
+ "size": 74038996,
+ "sha256": "109ddf6fcedd9d7b0433a812d3f3bf911f15a9dfa724e8e2584b59c2c8eec25f",
+ "notes": "إصلاح اهتزاز الصورة في أول اللعب، وانطلاق السيارة صار ناعمًا",
  "parts": [
   [
    "phone/c/6866cbe3e8ca.pck",
