@@ -1,10 +1,10 @@
 {
  "base": 9,
- "patch": 26,
- "file": "phone/9-26.pck",
- "size": 74039028,
- "sha256": "4ec9785a6e9d23b6bccd3b3d091ff79b6a4558ea041e521ba136cb0484e3efab",
- "notes": "إصلاح اهتزاز الصورة في أول اللعب، وانطلاق السيارة صار ناعمًا",
+ "patch": 27,
+ "file": "phone/9-27.pck",
+ "size": 74040532,
+ "sha256": "1dca5fad55c559ab25ebf3c771c2fa9d844e2ac2a23cd527fd6473594913fcaa",
+ "notes": "ركاب الميترو جالسون، وصوت الفرامل مسموع",
  "parts": [
   [
    "phone/c/6866cbe3e8ca.pck",
