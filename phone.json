@@ -1,9 +1,9 @@
 {
  "base": 9,
- "patch": 25,
- "file": "phone/9-25.pck",
- "size": 74038996,
- "sha256": "109ddf6fcedd9d7b0433a812d3f3bf911f15a9dfa724e8e2584b59c2c8eec25f",
+ "patch": 26,
+ "file": "phone/9-26.pck",
+ "size": 74039028,
+ "sha256": "4ec9785a6e9d23b6bccd3b3d091ff79b6a4558ea041e521ba136cb0484e3efab",
  "notes": "إصلاح اهتزاز الصورة في أول اللعب، وانطلاق السيارة صار ناعمًا",
  "parts": [
   [
